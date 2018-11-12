@@ -14,4 +14,4 @@ Test:
 
 example:
 
-![icon](http://behoimi.org/favicon.ico?v=4&s=30)
+<img src="http://behoimi.org/favicon.ico" width="30" height="30">
