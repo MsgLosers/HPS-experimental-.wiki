@@ -14,4 +14,4 @@ Test:
 
 example:
 
-<img src="http://behoimi.org/favicon.ico" width="16" height="16">
+<img src="http://behoimi.org/favicon.ico" width="24" height="24">
