@@ -1,7 +1,7 @@
 Welcome to the HPS-experimental- wiki!
 Test:
 
-![](https://placehold.it/15/FF6666/000000?text=NSFW)
+![#FF6666](https://placehold.it/15/FF6666/000000?text=NSFW)
 
 ![#99FF66](https://placehold.it/15/99FF66/000000?text=SFW)
 
