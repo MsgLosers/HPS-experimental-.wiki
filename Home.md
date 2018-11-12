@@ -2,16 +2,46 @@ Welcome to the HPS-experimental- wiki!
 Test:
 
 NSFW:
-![#FF6666](https://placehold.it/15/FF6666/000000?text=N)![#FF6666](https://placehold.it/15/FF6666/000000?text=S)![#FF6666](https://placehold.it/15/FF6666/000000?text=F)![#FF6666](https://placehold.it/15/FF6666/000000?text=W)
+
+![#FF6666](https://placehold.it/16/FF6666/000000?text=N)
+
+![#FF6666](https://placehold.it/16/FF6666/000000?text=S)
+
+![#FF6666](https://placehold.it/16/FF6666/000000?text=F)
+
+![#FF6666](https://placehold.it/16/FF6666/000000?text=W)
 
 SAFE:
-![#99FF66](https://placehold.it/15/99FF66/000000?text=S)![#99FF66](https://placehold.it/15/99FF66/000000?text=A)![#99FF66](https://placehold.it/15/99FF66/000000?text=F)![#99FF66](https://placehold.it/15/99FF66/000000?text=E)
+
+![#99FF66](https://placehold.it/16/99FF66/000000?text=S)
+
+![#99FF66](https://placehold.it/16/99FF66/000000?text=A)
+
+![#99FF66](https://placehold.it/16/99FF66/000000?text=F)
+
+![#99FF66](https://placehold.it/16/99FF66/000000?text=E)
 ***
 HTTP:
-![#FF6666](https://placehold.it/15/FF6666/000000?text=H)![#FF6666](https://placehold.it/15/FF6666/000000?text=T)![#FF6666](https://placehold.it/15/FF6666/000000?text=T)![#FF6666](https://placehold.it/15/FF6666/000000?text=P)
+
+![#FF6666](https://placehold.it/16/FF6666/000000?text=H)
+
+![#FF6666](https://placehold.it/16/FF6666/000000?text=T)
+
+![#FF6666](https://placehold.it/16/FF6666/000000?text=T)
+
+![#FF6666](https://placehold.it/16/FF6666/000000?text=P)
 
 HTTPS:
-![#99FF66](https://placehold.it/15/99FF66/000000?text=H)![#99FF66](https://placehold.it/15/99FF66/000000?text=T)![#99FF66](https://placehold.it/15/99FF66/000000?text=T)![#99FF66](https://placehold.it/15/99FF66/000000?text=P)![#99FF66](https://placehold.it/15/99FF66/000000?text=S)
+
+![#99FF66](https://placehold.it/16/99FF66/000000?text=H)
+
+![#99FF66](https://placehold.it/16/99FF66/000000?text=T)
+
+![#99FF66](https://placehold.it/16/99FF66/000000?text=T)
+
+![#99FF66](https://placehold.it/16/99FF66/000000?text=P)
+
+![#99FF66](https://placehold.it/16/99FF66/000000?text=S)
 ***
 Example:
 
@@ -108,9 +138,7 @@ Example:
  </tr>
  <tr>
   <td width=78 valign=top style='width:58.4pt;border:solid windowtext 1.0pt;
-  border-top:none;padding:0in 5.4pt 0in 5.4pt'>
-  <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-  normal'>![#FF6666](https://placehold.it/15/FF6666/000000?text=N)![#FF6666](https://placehold.it/15/FF6666/000000?text=S)![#FF6666](https://placehold.it/15/FF6666/000000?text=F)![#FF6666](https://placehold.it/15/FF6666/000000?text=W)</p>
+  border-top:none;padding:0in 5.4pt 0in 5.4pt'>![#FF6666](https://placehold.it/15/FF6666/000000?text=N)![#FF6666](https://placehold.it/15/FF6666/000000?text=S)![#FF6666](https://placehold.it/15/FF6666/000000?text=F)![#FF6666](https://placehold.it/15/FF6666/000000?text=W)
   </td>
   <td width=78 valign=top style='width:58.4pt;border-top:none;border-left:none;
   border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
