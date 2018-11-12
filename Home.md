@@ -12,3 +12,6 @@ Test:
 ***
 .
 
+example:
+
+![icon](http://behoimi.org/favicon.ico){:height="30px" width="30px"}
