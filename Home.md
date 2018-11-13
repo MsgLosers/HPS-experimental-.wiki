@@ -1,1 +1,1 @@
-jeeze github your wiki is shit.
+gee github your wiki is shit.
